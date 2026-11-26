@@ -27,11 +27,11 @@ function verifyKey() {
 function goToCelebration(day) {
     const wishTitle = document.getElementById('birthdayWish');
     wishTitle.innerHTML = `Happy Birthday,<br><span style="color: #ff4757;">${targetName}</span>!`;
-    const birthdayDate = 1;
-}
-function handleDateClick(clickedDate) {
-    if (Number(clickedDate) === birthdayDate) {goToCelebration()};
-    else {alert("Error!That Is Not Your Precious Day.Please Select The Right Date")}
+//     const birthdayDate = 1;
+// }
+// function handleDateClick(clickedDate) {
+//     if (Number(clickedDate) === birthdayDate) {goToCelebration()};
+//     else {alert("Error!That Is Not Your Precious Day.Please Select The Right Date")}
 
     switchPage('page2', 'page3');
     burstPoppers();
