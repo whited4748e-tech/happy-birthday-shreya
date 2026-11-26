@@ -1,4 +1,5 @@
 let targetName = "SHREYA";
+let targetDate = "1";
 let animationFrameId;
 
 function switchPage(hideId, showId) {
@@ -27,7 +28,8 @@ function verifyKey() {
 //     const wishTitle = document.getElementById('birthdayWish');
 //     wishTitle.innerHTML = `Happy Birthday,<br><span style="color: #ff4757;">${targetName}</span>!`;
     // Change this number to Shreya's actual birthday date
-const birthdayDate = 1; 
+// function goToCelebration(day)
+    const birthdayDate = 1; 
 
 // Inside your date click function:
 function handleDateClick(clickedDate) {
