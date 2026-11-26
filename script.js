@@ -1,5 +1,5 @@
 let targetName = "SHREYA";
-let targetDate = "1";
+// let targetDate = "1";
 let animationFrameId;
 
 function switchPage(hideId, showId) {
@@ -24,23 +24,14 @@ function verifyKey() {
 }
 
 // // Calendar Date Click Action
-// function goToCelebration(1) {
-//     const wishTitle = document.getElementById('birthdayWish');
-//     wishTitle.innerHTML = `Happy Birthday,<br><span style="color: #ff4757;">${targetName}</span>!`;
-    // Change this number to Shreya's actual birthday date
-// function goToCelebration(day)
-    const birthdayDate = 1; 
-
-// Inside your date click function:
-function handleDateClick(clickedDate) {
-  if (Number(clickedDate) === birthdayDate) {
-    // Keep your existing code here that opens the celebration page!
-    goToCelebration(); 
-  } else {
-    // Show an error for any other date
-    alert("❌ Oops! That is not your precious day! Try again.");
-  }
+function goToCelebration(1) {
+    const wishTitle = document.getElementById('birthdayWish');
+    wishTitle.innerHTML = `Happy Birthday,<br><span style="color: #ff4757;">${targetName}</span>!`;
+    const birthdayDate = 1;
 }
+function handleDateClick(clickedDate) {
+    if (Number(clickedDate) === birthdayDate) {goToCelebration()};
+    else {alert("Error!That Is Not Your Precious Day.Please Select The Right Date")}
 
     switchPage('page2', 'page3');
     burstPoppers();
