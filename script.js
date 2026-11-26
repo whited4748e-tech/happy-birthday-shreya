@@ -23,7 +23,7 @@ function verifyKey() {
 }
 
 // Calendar Date Click Action
-function goToCelebration(day) {
+function goToCelebration(1) {
     const wishTitle = document.getElementById('birthdayWish');
     wishTitle.innerHTML = `Happy Birthday,<br><span style="color: #ff4757;">${targetName}</span>!`;
     
