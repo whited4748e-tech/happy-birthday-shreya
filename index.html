@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>December 2026 Calendar & Celebration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas layer for the bottom-corner popper bursts -->
+    <canvas id="popperCanvas"></canvas>
+
+    <div class="container">
+        <!-- PAGE 1: Password Input View -->
+        <div id="page1" class="page active">
+            <div class="instruction-text">🔒 Access Restricted<br>Please Enter Your Precious Name!</div>
+            <input type="password" id="passwordKey" class="input-box" placeholder="Enter Secret Name..." autocomplete="off">
+            <div id="errorMessage" class="error-msg">You Have Not Entered Your Precious Name! Access denied.</div>
+            <br>
+            <button class="btn" onclick="verifyKey()">Magical Calendar For You! 📅</button>
+        </div>
+
+        <!-- PAGE 2: Calendar View -->
+        <div id="page2" class="page">
+            <h1>December</h1>
+            <div class="year-subtitle">Select Your Precious Day!</div>
+            <div class="calendar-grid">
+                <div class="weekday">Su</div><div class="weekday">Mo</div><div class="weekday">Tu</div>
+                <div class="weekday">We</div><div class="weekday">Th</div><div class="weekday">Fr</div>
+                <div class="weekday">Sa</div>
+                
+                <!-- Blank spaces to push Dec 1st to Tuesday -->
+                <div class="day empty"></div><div class="day empty"></div>
+                
+                <!-- Calendar dates -->
+                <div class="day" onclick="goToCelebration(1)">1</div><div class="day" onclick="goToCelebration(2)">2</div>
+                <div class="day" onclick="goToCelebration(3)">3</div><div class="day" onclick="goToCelebration(4)">4</div>
+                <div class="day" onclick="goToCelebration(5)">5</div><div class="day" onclick="goToCelebration(6)">6</div>
+                <div class="day" onclick="goToCelebration(7)">7</div><div class="day" onclick="goToCelebration(8)">8</div>
+                <div class="day" onclick="goToCelebration(9)">9</div><div class="day" onclick="goToCelebration(10)">10</div>
+                <div class="day" onclick="goToCelebration(11)">11</div><div class="day" onclick="goToCelebration(12)">12</div>
+                <div class="day" onclick="goToCelebration(13)">13</div><div class="day" onclick="goToCelebration(14)">14</div>
+                <div class="day" onclick="goToCelebration(15)">15</div><div class="day" onclick="goToCelebration(16)">16</div>
+                <div class="day" onclick="goToCelebration(17)">17</div><div class="day" onclick="goToCelebration(18)">18</div>
+                <div class="day" onclick="goToCelebration(19)">19</div><div class="day" onclick="goToCelebration(20)">20</div>
+                <div class="day" onclick="goToCelebration(21)">21</div><div class="day" onclick="goToCelebration(22)">22</div>
+                <div class="day" onclick="goToCelebration(23)">23</div><div class="day" onclick="goToCelebration(24)">24</div>
+                <div class="day" onclick="goToCelebration(25)">25</div><div class="day" onclick="goToCelebration(26)">26</div>
+                <div class="day" onclick="goToCelebration(27)">27</div><div class="day" onclick="goToCelebration(28)">28</div>
+                <div class="day" onclick="goToCelebration(29)">29</div><div class="day" onclick="goToCelebration(30)">30</div>
+                <div class="day" onclick="goToCelebration(31)">31</div>
+            </div>
+        </div>
+
+        <!-- PAGE 3: Birthday Celebration View -->
+        <div id="page3" class="page">
+            <div class="cake">🎉🎂🎉</div>
+            <div class="celebration-title" id="birthdayWish">Happy Birthday!</div>
+            <p class="celebration-subtext">Wishing you a spectacular year ahead filled with magic and endless success! ✨</p>
+            <button class="btn btn-reset" onclick="resetApp()">Want To See It Once Again! Click Here.</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
