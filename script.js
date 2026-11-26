@@ -1,4 +1,4 @@
-let targetName = "rounak";
+let targetName = "SHREYA";
 let animationFrameId;
 
 function switchPage(hideId, showId) {
